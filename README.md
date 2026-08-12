@@ -1,24 +1,25 @@
 # Waveshare ESP32-P4-Pico KiCad
 
-KiCad footprint and symbol for Waveshare ESP32-P4-Pico based on the docs from waveshare.
+KiCad footprint and symbol for the Waveshare ESP32-P4-Pico, based on Waveshare's official documentation.
 
-all the files are inside the `main` folder.
-documentation and dxf from waveshare is present in the `docs` folder.
+All library files are in `main/`. Waveshare's original documentation and DXF are in `docs/`.
 
-Usage:
+## Usage
 
-click here to only download the stuff needed for KiCad, and import accordingly:
+click [here](https://download-directory.github.io/?url=https://github.com/dialgorithm/Waveshare-ESP32-P4-Pico-KiCad/tree/ce7193e0e38e640a35bb880f6d1a5c6d2a7c857c/main) to download the `main` folder and import:
 
-Symbol: import `Waveshare_ESP32-P4-Pico.kicad_sym`
-Footprint: import `Waveshare ESP32-P4-Pico.pretty`
-Step: import `Waveshare ESP32-P4-Pico.stp`
+| File                                | Import as |
+| ----------------------------------- | --------- |
+| `Waveshare_ESP32-P4-Pico.kicad_sym` | Symbol    |
+| `Waveshare ESP32-P4-Pico.pretty`    | Footprint |
+| `Waveshare ESP32-P4-Pico.stp`       | 3D model  |
 
-Preview:
+## Preview
 
-| Symbol                | Footprint                   |
-| --------------------- | --------------------------- |
-| ![symbol](symbol.png) | ![footprint](footprint.png) |
+| Symbol                       | Footprint                          |
+| ---------------------------- | ---------------------------------- |
+| ![symbol](assets/symbol.png) | ![footprint](assets/footprint.png) |
 
-| Fusion        | 3d KiCad            |
-| ------------- | ------------------- |
-| ![3d](3d.png) | ![3dpcb](3dpcb.png) |
+| Fusion 360           | KiCad 3D                   |
+| -------------------- | -------------------------- |
+| ![3d](assets/3d.png) | ![3dpcb](assets/3dpcb.png) |
